@@ -45,7 +45,7 @@ const initializeApp = async () => {
     
     // Sync all models with the database
     console.log('Syncing database models...');
-    await syncModels(); // Use { force: true } to recreate tables
+    await syncModels(true); // Force: true to recreate tables and ensure all tables exist
     
     // Create initial admin user if none exists
     await createInitialAdmin();

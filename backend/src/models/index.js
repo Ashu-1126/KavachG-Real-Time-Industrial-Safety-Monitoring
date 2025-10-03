@@ -26,9 +26,9 @@ const createInitialAdmin = async () => {
     if (adminCount === 0) {
       // Create admin user
       await User.create({
-        name: 'Admin User',
-        email: 'admin@kavachg.com',
-        password: 'admin123',
+        name: 'Admin',
+        email: 'admin@12.com',
+        password: 'admin123456',
         role: 'admin'
       });
       console.log('Initial admin user created');

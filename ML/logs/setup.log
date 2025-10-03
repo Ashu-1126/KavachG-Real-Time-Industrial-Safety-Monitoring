@@ -25,3 +25,23 @@
 2025-04-24 01:29:29,156 - INFO - 
 You can now run the safety system using:
 2025-04-24 01:29:29,157 - INFO - python incident_tracker/run_safety_system.py --source sample_test/Fire.mp4 --show
+2025-04-24 08:14:14,715 - INFO - Starting environment setup...
+2025-04-24 08:14:14,716 - INFO - Created directory: logs
+2025-04-24 08:14:14,717 - INFO - Created directory: detections
+2025-04-24 08:14:14,717 - INFO - Created directory: models
+2025-04-24 08:14:14,717 - INFO - Installing required packages...
+2025-04-24 08:16:11,709 - INFO - Successfully installed required packages
+2025-04-24 08:16:11,710 - INFO - Environment setup completed successfully!
+2025-04-24 08:16:11,710 - INFO - 
+You can now run the safety system using:
+2025-04-24 08:16:11,710 - INFO - python incident_tracker/run_safety_system.py --source sample_test/Fire.mp4 --show
+2025-04-24 08:17:28,962 - INFO - Starting environment setup...
+2025-04-24 08:17:28,963 - INFO - Created directory: logs
+2025-04-24 08:17:28,963 - INFO - Created directory: detections
+2025-04-24 08:17:28,963 - INFO - Created directory: models
+2025-04-24 08:17:28,963 - INFO - Installing required packages...
+2025-04-24 08:17:31,594 - INFO - Successfully installed required packages
+2025-04-24 08:17:31,594 - INFO - Environment setup completed successfully!
+2025-04-24 08:17:31,594 - INFO - 
+You can now run the safety system using:
+2025-04-24 08:17:31,594 - INFO - python incident_tracker/run_safety_system.py --source sample_test/Fire.mp4 --show
